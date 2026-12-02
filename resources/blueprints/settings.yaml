@@ -1,0 +1,11 @@
+tabs:
+  main:
+    sections:
+      - display: API
+        fields:
+          - handle: api_key
+            field:
+              type: text
+              display: API Key
+              instructions: 'Create a key in MailerLite under Integrations → MailerLite API. Without a key, MailerLite connections are skipped.'
+              input_type: password

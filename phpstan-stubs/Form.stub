@@ -1,0 +1,18 @@
+<?php
+
+namespace Statamic\Contracts\Forms;
+
+interface Submission
+{
+}
+
+interface Form
+{
+    /**
+     * Statamic documents a submission, but the repository returns null for submissions that were not stored.
+     *
+     * @param  string  $id
+     * @return Submission|null
+     */
+    public function submission($id);
+}

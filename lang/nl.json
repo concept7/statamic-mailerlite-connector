@@ -1,0 +1,23 @@
+{
+    "Add Field": "Veld toevoegen",
+    "Add MailerLite Connection": "MailerLite-koppeling toevoegen",
+    "Add your MailerLite API key in the addon settings before connecting this form.": "Vul eerst de MailerLite API-sleutel in bij de instellingen van de addon voordat je dit formulier koppelt.",
+    "Always subscribe": "Altijd inschrijven",
+    "Are you sure you want to delete this MailerLite connection?": "Weet je zeker dat je deze MailerLite-koppeling wilt verwijderen?",
+    "Choose the MailerLite field each value is sent to. Type @ to insert a form field. A value for Email is required.": "Kies naar welk MailerLite-veld elke waarde gaat. Typ @ om een formulierveld in te voegen. Een waarde voor E-mail is verplicht.",
+    "Delete MailerLite Connection": "MailerLite-koppeling verwijderen",
+    "Each MailerLite field can only be mapped once.": "Elk MailerLite-veld kan maar één keer gekoppeld worden.",
+    "Each submission is sent to MailerLite as a subscriber. Existing subscribers are updated.": "Elke inzending wordt als abonnee naar MailerLite gestuurd. Bestaande abonnees worden bijgewerkt.",
+    "Email": "E-mail",
+    "Fields": "Velden",
+    "Groups": "Groepen",
+    "Map a value to the MailerLite Email field.": "Koppel een waarde aan het MailerLite-veld E-mail.",
+    "MailerLite": "MailerLite",
+    "MailerLite Field": "MailerLite-veld",
+    "No groups": "Geen groepen",
+    "Open addon settings": "Instellingen openen",
+    "Subscribe if...": "Inschrijven als...",
+    "Subscribe submissions to MailerLite.": "Schrijf inzendingen in bij MailerLite.",
+    "Subscribers are added to these groups.": "Abonnees worden aan deze groepen toegevoegd.",
+    "Value": "Waarde"
+}
