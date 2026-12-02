@@ -1,3 +1,5 @@
+![MailerLite Connector for Statamic: send form submissions to MailerLite](https://raw.githubusercontent.com/concept7/statamic-mailerlite-connector/0.x/art/banner.png)
+
 # MailerLite Connector for Statamic
 
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/concept7/statamic-mailerlite-connector.svg?style=flat-square)](https://packagist.org/packages/concept7/statamic-mailerlite-connector)
@@ -50,6 +52,8 @@ connections:
 ```
 
 ## How it works
+
+![A visitor submits a form, the connector maps it, and a queued job subscribes them in MailerLite](https://raw.githubusercontent.com/concept7/statamic-mailerlite-connector/0.x/art/how-it-works.png)
 
 When a submission is finalized (not for spam), every matching MailerLite connection queues a job. The job resolves the mapped values, leaves out empty ones, and calls MailerLite's [create or update subscriber](https://developers.mailerlite.com/docs/subscribers.html#create-upsert-subscriber) endpoint through the [MailerLite PHP SDK](https://github.com/mailerlite/mailerlite-php). Existing subscribers are updated and added to the groups. For submissions from the site, the visitor's IP address is sent along.
 
